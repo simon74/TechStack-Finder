@@ -39,7 +39,7 @@
             findings.cms.push({
                 name: 'WordPress',
                 confidence: 'Høj',
-                indicators: ['wp-content', 'wp-includes', eller 'meta generator tag']
+                indicators: ['wp-content, wp-includes eller meta generator tag']
             });
         }
 
@@ -51,7 +51,7 @@
             findings.cms.push({
                 name: 'Drupal',
                 confidence: 'Høj',
-                indicators: ['drupal.js', '/sites/default/', eller 'Drupal.settings']
+                indicators: ['drupal.js, /sites/default/ eller Drupal.settings']
             });
         }
 
@@ -62,7 +62,7 @@
             findings.cms.push({
                 name: 'Joomla',
                 confidence: 'Høj',
-                indicators: ['/components/com_', eller 'Joomla meta tag']
+                indicators: ['/components/com_ eller Joomla meta tag']
             });
         }
 
@@ -74,7 +74,7 @@
             findings.cms.push({
                 name: 'Statamic',
                 confidence: 'Høj',
-                indicators: ['statamic string', '/statamic/', eller 'window.Statamic']
+                indicators: ['statamic string, /statamic/ eller window.Statamic']
             });
         }
 
@@ -86,7 +86,7 @@
             findings.cms.push({
                 name: 'Umbraco',
                 confidence: 'Høj',
-                indicators: ['umbraco string', '/umbraco/', eller 'Umbraco.Sys']
+                indicators: ['umbraco string, /umbraco/ eller Umbraco.Sys']
             });
         }
 
@@ -97,7 +97,7 @@
             findings.cms.push({
                 name: 'Shopify',
                 confidence: 'Høj',
-                indicators: ['cdn.shopify.com', 'Shopify.theme', eller 'shopify-section']
+                indicators: ['cdn.shopify.com, Shopify.theme eller shopify-section']
             });
         }
 
@@ -108,7 +108,7 @@
             findings.cms.push({
                 name: 'Wix',
                 confidence: 'Høj',
-                indicators: ['_wix', 'wix.com', eller 'X-Wix- prefix']
+                indicators: ['_wix, wix.com eller X-Wix- prefix']
             });
         }
 
@@ -139,7 +139,7 @@
             findings.cms.push({
                 name: 'Magento',
                 confidence: 'Høj',
-                indicators: ['Mage.', '/mage/', eller 'var/Magento']
+                indicators: ['Mage., /mage/ eller var/Magento']
             });
         }
 
@@ -181,7 +181,7 @@
             findings.frameworks.push({
                 name: 'React',
                 confidence: 'Høj',
-                indicators: ['window.React, data-react attributes, eller react div']
+                indicators: ['window.React, data-react attributes eller react div']
             });
         }
 
@@ -204,7 +204,7 @@
             findings.frameworks.push({
                 name: 'Angular / AngularJS',
                 confidence: 'Høj',
-                indicators: ['window.angular, ng attributes, eller ng-version']
+                indicators: ['window.angular, ng attributes eller ng-version']
             });
         }
 
@@ -226,7 +226,7 @@
             findings.frameworks.push({
                 name: 'Next.js',
                 confidence: 'Høj',
-                indicators: ['__NEXT_DATA__, #__next, eller _next/static']
+                indicators: ['__NEXT_DATA__, #__next eller _next/static']
             });
         }
 
@@ -237,7 +237,7 @@
             findings.frameworks.push({
                 name: 'Nuxt.js',
                 confidence: 'Høj',
-                indicators: ['window.$nuxt, #__nuxt, eller _nuxt/']
+                indicators: ['window.$nuxt, #__nuxt eller _nuxt/']
             });
         }
 
@@ -258,7 +258,7 @@
             findings.libraries.push({
                 name: 'Bootstrap',
                 confidence: 'Høj',
-                indicators: ['window.bootstrap, bootstrap klasser, eller bootstrap CSS']
+                indicators: ['window.bootstrap, bootstrap klasser eller bootstrap CSS']
             });
         }
 
@@ -291,7 +291,7 @@
             findings.analytics.push({
                 name: 'Google Analytics (Universal)',
                 confidence: 'Høj',
-                indicators: ['window.ga, _gaq, eller analytics.js']
+                indicators: ['window.ga, _gaq eller analytics.js']
             });
         }
 
@@ -313,7 +313,7 @@
             findings.analytics.push({
                 name: 'Google Tag Manager',
                 confidence: 'Høj',
-                indicators: ['window.google_tag_manager, dataLayer, eller gtm.js']
+                indicators: ['window.google_tag_manager, dataLayer eller gtm.js']
             });
         }
 
@@ -324,7 +324,7 @@
             findings.analytics.push({
                 name: 'Hotjar',
                 confidence: 'Høj',
-                indicators: ['window.hj, hotjar.com, eller _hjSettings']
+                indicators: ['window.hj, hotjar.com eller _hjSettings']
             });
         }
 
@@ -345,7 +345,7 @@
             findings.analytics.push({
                 name: 'Segment',
                 confidence: 'Høj',
-                indicators: ['window.analytics.load, segment.com, eller cdn.segment.io']
+                indicators: ['window.analytics.load, segment.com eller cdn.segment.io']
             });
         }
 
@@ -356,7 +356,7 @@
             findings.analytics.push({
                 name: 'Matomo / Piwik',
                 confidence: 'Høj',
-                indicators: ['window._paq, matomo.js, eller piwik.js']
+                indicators: ['window._paq, matomo.js eller piwik.js']
             });
         }
     }
@@ -377,7 +377,7 @@
             findings.marketing.push({
                 name: 'Facebook Pixel',
                 confidence: 'Høj',
-                indicators: ['window.fbq, fbevents.js, eller facebook.com/tr']
+                indicators: ['window.fbq, fbevents.js eller facebook.com/tr']
             });
         }
 
@@ -488,7 +488,7 @@
             findings.marketing.push({
                 name: 'HubSpot',
                 confidence: 'Høj',
-                indicators: ['window._hsq, HubSpotConversations, eller hs-scripts.com']
+                indicators: ['window._hsq, HubSpotConversations eller hs-scripts.com']
             });
         }
     }
